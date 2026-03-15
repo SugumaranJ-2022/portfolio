@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sugumaran J</title>
+  <link rel="icon" href="images/formal - Copy.png" type="image/png" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+  integrity="sha512‑…(your integrity)…" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <h1 class="glitch">Sugumaran J</h1>
+  <script>
+for(let i=0;i<50;i++){
+  let dot = document.createElement("div");
+  dot.className="particle";
+  document.body.appendChild(dot);
+
+  dot.style.left=Math.random()*100+"vw";
+  dot.style.top=Math.random()*100+"vh";
+}
+</script>
+<script>
+document.addEventListener("mousemove", (e) => {
+  let spark = document.createElement("span");
+  spark.className = "cursor";
+  spark.style.left = e.pageX + "px";
+  spark.style.top = e.pageY + "px";
+  document.body.appendChild(spark);
+  setTimeout(()=> spark.remove(), 500);
+});
+</script>
+  
+  <!-- ======= Header / Navbar ======= -->
+<header class="header">
+  <div class="logo">Welcome to My Bio…</div>
+
+  <!---menu Button --->
+     <div class="menu-btn" id="menu-btn">
+      <i class="fa fa-bars"></i>
+    </div>
+
+  <!-- Navigation Links -->
+  <nav class="navbar" id="navbar">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#edus">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#Internship">Internship</a></li>
+      <li><a href="#portfolio">Project</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<style>
+  /* ======= Responsive Navbar ======= */
+.menu-btn {
+  display: none;
+  font-size: 25px;
+  color:cyan;
+  cursor: pointer;
+}
+
+@media (max-width: 850px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .navbar {
+    position: absolute;
+    top: 68px;
+    right: -100%;
+    width: 100%;
+    background:#1e293b;
+    transition: 0.10s;
+  }
+
+  .navbar.active {
+    right: 10px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    text-align: center;
+    padding: 5px;
+  }
+
+  .navbar ul li {
+    margin: 5px;
+  }
+}
+
+</style>
+
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const navbar = document.getElementById('navbar');
+  const menuIcon = menuBtn.querySelector('i');
+  const navLinks = document.querySelectorAll('#navbar a');
+
+
+  menuBtn.addEventListener('click', () => {
+    navbar.classList.toggle('active');
+    menuIcon.classList.toggle('fa-bars');
+    menuIcon.classList.toggle('fa-xmark');
+  });
+
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      navbar.classList.remove('active');  
+      menuIcon.classList.remove('fa-xmark');
+      menuIcon.classList.add('fa-bars');  
+    });
+  });
+</script>
+
+
+  <!-- Home Section -->
+  <section class="hero" id="home">
+    <div class="content">
+      <h3>Hello Everyone, This's</h3>
+      <h1>Sugumaran J</h1>
+      <h2>And I'm a <span class="multiple-text"></span></h2>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      new Typed('.multiple-text', {
+  strings: ['Web Developer!', 'Software Developer!', 'Full Stack Developer!','Editor!'],
+  typeSpeed: 100,
+  backSpeed: 100,
+  backDelay: 1000,
+  loop: true
+});
+  });
+  </script>
+
+      <p>Entry-level Junior Full Stack / Web Developer with hands-on experience in designing, developing, and deploying 
+responsive web applications using React.js, JavaScript, Python (Flask), PHP, and MySQL. <br> <br> Strong understanding of RESTful 
+APIs, authentication, MVC architecture, Software Development Lifecycle (SDLC), Agile methodology, and CRUD 
+operations. <br><br> Experienced in deploying applications on Netlify and Render, collaborating in team environments, and using 
+Git/GitHub for version control. <br> Passionate about writing clean, maintainable code and continuously improving application 
+performance.
+</p>
+
+      <div class="social-icons">
+        <a href="https://github.com/SugumaranJ-2022"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.instagram.com/_sugumaran_04_/?utm_source=qr&igsh=MThyMjZ3aHN2cWMxdQ%3D%3D#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/sugumaran-j-a12879254"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div> <br>
+      <a href="Certificates/Sugumaran_Junior_Full_Stack_Developer.pdf" class="resume-btn">View Resume</a>
+    </div>
+
+    <div class="image-box">
+      <img src="images/formal - Copy.png" alt="sugumaran">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="images/Sugumaran_Hd.png" alt="About Image">
+    </div>
+    <div class="about-content">
+      <h2 class="heading"> <span>About Me!..</span></h2>
+      <h2> <span> Full Stack Developer!..</span></h2>
+      <p>👋 Hello Everyone, I'm sugumaran J, a passionate Web development, software designer and Editor. My journey in
+        development and design is driven by a love for creating intuitive and engaging user experiences. With a strong 
+        foundation in design principles and a keen eye for detail, I strive to craft interfaces that are not 
+        only visually appealing but also highly functional… 
+        <br><br>  
+         💻What excites me most about the IT field is its endless potential for innovation. Every new framework, tool, or challenge opens up 
+        opportunities to grow and think differently. I take pride in writing clean, efficient code and designing systems that make technology 
+        simple for users. <br>My ultimate goal is to become a dynamic IT professional who not only codes but also creates - contributing to 
+        projects that push boundaries and inspire others in the digital world. <br><br>💬 " Technology is the art of turning imagination into 
+        reality.... " </p> <br>
+        <a href="https://www.linkedin.com/in/sugumaran-j-a12879254" class="btn">LinkedIn</a>
+        <a href="https://github.com/SugumaranJ-2022" class="btn">Github</a>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="edus" class="skills-section">
+    <h2 class="heading"> <span>My Education</span></h2>
+     <div class="edu-container">
+
+      <div class="edu-box">
+        <i class="fas fa-award"></i>
+        <h3>10th from Sri Bhagavan. Neminatha. Hr. Sec. School - Tirumalai.  </h3>
+        <h2>83.2%</h2>
+        <p>Issued on 2020 </p>
+        <a href="Certificates/10th Mark Sheet.png" class="btn">Click Me</a>
+      </div>
+      <div class="edu-box">
+        <i class="fas fa-award"></i>
+        <h3>12th from SC Govt. Boys. Hr. Sec. School - Kalambur.</h3>
+        <h2>66.75%</h2>
+        <p>Issued on 2022</p>
+        <a href="Certificates/12th Mark Sheet.png" class="btn">Click Me</a>
+      </div>
+      <div class="edu-box">
+        <i class="fas fa-award"></i>
+        <h3>BCA from Guru Nanak College (Autonomous), Chennai.</h3>
+        <h2>CGPA 8.39</h2>
+        <p>Issued on 2025</p>
+        <a href="Certificates/consolidate.pdf" class="btn">Click Me</a>
+      </div>
+      <div class="edu-box">
+        <i class="fas fa-award"></i>
+        <h3>MCA from SRM Institute of Science and Technology (Ktr - Campus) Chennai</h3>
+        <h2>pursuing</h2>
+        <p>Issued on 2027</p>
+        <a href="" class="btn">Click Me</a>
+      </div>
+    </div>
+  </section> 
+
+  <!-- Certifications Section -->
+  <section class="skills-section" id="certifications">
+    <h2 class="heading"> <span> My Certifications</span></h2>
+    <div class="certification-container">
+
+       <div class="certification-box">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Full Stack Developer</h3>
+        <p>Issued by Oasis technologies private limited (Cad point) <br><br> Jun - 17 - 2024 </p>
+        <a href="Certificates/Certificate.jpg" class="btn">View Certificate </a>
+      </div>
+
+      <div class="certification-box">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Microsoft Python</h3><br>
+        <p>Issued by Microsoft <br><br> Dec - 7 - 2025 </p>
+        <a href="Certificates/Microsoft Python.pdf" class="btn">View Certificate </a>
+      </div>
+      
+      <div class="certification-box">
+        <i class="fa-brands fa-python"></i>
+        <h3>Python Programming Fundamentals.</h3>
+        <p>Issued by Microsoft <br><br> Oct - 7 - 2025</p>
+        <a href="Certificates/Python Programming Fundamentals.jpg" class="btn"> View Certificate</a>
+      </div>
+
+      <div class="certification-box">
+        <i class="fa-solid fa-database"></i>
+        <h3>Data Analysis and Visualization with Python</h3>
+        <p>Issued by Microsoft <br> <br> Nov - 16 - 2025</p>
+        <a href="Certificates/Data analysis and visualization with python_page-0001.jpg" class="btn"> View Certificate</a>
+      </div>
+
+      <div class="certification-box">
+        <i class="fa-solid fa-database"></i>
+        <h3>Automation and Scripting with Python</h3>
+        <p>Issued by Microsoft <br><br> Nov - 19 - 2025</p>
+        <a href="Certificates/Automation and Scripting with Python.pdf" class="btn"> View Certificate</a>
+      </div>
+
+      <div class="certification-box">
+        <i class="fa-brands fa-python"></i>
+        <h3>Web development with python.</h3>
+        <p>Issued by Microsoft <br><br> Aug - 29 - 2025</p>
+        <a href="Certificates/Web development with python.jpg" class="btn">View Certificate</a>
+      </div>
+
+      <div class="certification-box">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Advanced Python Development Techniques</h3>
+        <p>Issued by Microsoft <br><br> Dec - 7 - 2025 </p>
+        <a href="Certificates/Advanced Python Development Techniques.pdf" class="btn">View Certificate </a>
+      </div>
+
+      <div class="certification-box">
+        <i class="fa-brands fa-python"></i>
+        <h3>Sara's Open AI and Gen Ai</h3>
+        <p>Issued by SRM University <br><br> Nov - 10 - 2025</p>
+        <a href="Certificates/Sara's Open AI and Gen Ai.pdf" class="btn">View Certificate</a>
+      </div>
+
+      <div class="certification-box">
+        <i class="fa-brands fa-python"></i>
+        <h3>Data Mining Part I</h3>
+        <p>Issued by SRM University<br><br> Oct - 16 - 2025</p>
+        <a href="Certificates/Data Mining Part I.pdf" class="btn">View Certificate</a>
+      </div>
+   
+      <div class="certification-box">
+        <i class="fa-solid fa-database"></i> 
+        <h3>Connecting to a MongoDB Database</h3>
+        <p>Issued by MongoDB <br>Jul - 25 - 2024</p>
+        <a href="Certificates/Connecting to a MongoDB Database.pdf" class="btn">View Certificate</a>
+      </div>
+     
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+<section id="skills" class="skills-section">
+  <h2 class="heading"> <span>Technical Skills</span></h2>
+  <div class="skills-container">
+
+        <!-- Programming Languages -->
+    <div class="skill-card">
+      <h3><i class="fa-solid fa-bolt"></i> Languages</h3>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>HTML</span>
+          <span class="value">95%</span>
+        </div>
+        <div class="progress"><div style="width: 95%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>CSS</span>
+          <span class="value">90%</span>
+        </div>
+        <div class="progress"><div style="width: 90%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Java Script</span>
+          <span class="value">80%</span>
+        </div>
+        <div class="progress"><div style="width: 80%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Python</span>
+          <span class="value">80%</span>
+        </div>
+        <div class="progress"><div style="width: 80%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Java</span>
+          <span class="value">70%</span>
+        </div>
+        <div class="progress"><div style="width: 70%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Database Technology</span>
+          <span class="value">85%</span>
+        </div>
+        <div class="progress"><div style="width: 85%;"></div></div>
+      </div>
+    </div>
+
+        <!-- soft Skills -->
+    <div class="skill-card">
+      <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Soft Skills</h3>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Problem Solving</span>
+          <span class="value">85%</span>
+        </div>
+        <div class="progress"><div style="width: 85%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Presentation Skills</span>
+          <span class="value">90%</span>
+        </div>
+        <div class="progress"><div style="width: 90%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Adaptability</span>
+          <span class="value">85%</span>
+        </div>
+        <div class="progress"><div style="width: 85%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Quick learninig</span>
+          <span class="value">90%</span>
+        </div>
+        <div class="progress"><div style="width: 90%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Teamwork</span>
+          <span class="value">95%</span>
+        </div>
+        <div class="progress"><div style="width: 95%;"></div></div>
+      </div>
+    </div>
+
+    <!-- Microsoft Office -->
+    <div class="skill-card">
+      <h3><i class="fa-solid fa-bolt"></i> Microsoft Office Suite</h3>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Word</span>
+          <span class="value">100%</span>
+        </div>
+        <div class="progress"><div style="width: 100%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Excel</span>
+          <span class="value">75%</span>
+        </div>
+        <div class="progress"><div style="width: 75%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>PowerPoint</span>
+          <span class="value">100%</span>
+        </div>
+        <div class="progress"><div style="width: 100%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Outlook</span>
+          <span class="value">100%</span>
+        </div>
+        <div class="progress"><div style="width: 100%;"></div></div>
+      </div>
+    </div>
+
+     <!-- Software Tools -->
+    <div class="skill-card">
+      <h3><i class="fa-solid fa-code"></i> Software Tools</h3>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>VS Code</span>
+          <span class="value">100%</span>
+        </div>
+        <div class="progress"><div style="width: 100%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Git</span>
+          <span class="value">75%</span>
+        </div>
+        <div class="progress"><div style="width: 75%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>GitHub</span>
+          <span class="value">90%</span>
+        </div>
+        <div class="progress"><div style="width: 90%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Docker</span>
+          <span class="value">70%</span>
+        </div>
+        <div class="progress"><div style="width: 70%;"></div></div>
+      </div>
+    </div>
+
+    <!-- Editing Skills -->
+    <div class="skill-card">
+      <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Editing Skills</h3>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>DaVinci Resolve</span>
+          <span class="value">65%</span>
+        </div>
+        <div class="progress"><div style="width: 65%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Adobe Premiere</span>
+          <span class="value">25%</span>
+        </div>
+        <div class="progress"><div style="width: 25%;"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-top">
+          <span>Photoshop</span>
+          <span class="value">60%</span>
+        </div>
+        <div class="progress"><div style="width: 60%;"></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!---Internship Experiences ---->
+
+  <section class="skills-section" id="Internship">
+    <h2 class="heading"> <span> My Internship Experiences</span></h2>
+    <div class="certification-container">
+
+       <div class="certification-box">
+        <i class="fa-brands fa-gitkraken"></i>
+        <h3>Web Development</h3> <br>
+        <p>Issued by Oasis technologies private limited (Cad point) <br> 10 - May - 2024 to 10 - Jun - 2024 </p>
+        <a href="Certificates/Internship Certificate.jpg" class="btn">View Certificate </a>
+      </div>
+
+      <div class="certification-box">
+        <i class="fa-brands fa-gitkraken"></i>
+        <h3>Python Full Stack Developer</h3> <br>
+        <p>Issued by AICTE – EduSkills Virtual Internship Program.<br> Jan 2026 - Mar 2026 </p>
+        <a href="Certificates/AICTE_Offer_Letter.pdf" class="btn">View Offer Letter </a>       
+        <a href="Certificates/Python_Full_Stack_Internship.pdf" class="btn">View Certificate </a>
+      </div>
+    </div>
+  </section>  
+
+
+
+  <!-- Project Section -->
+  <section class="skills-section" id="portfolio">
+    <h2 class="heading"> <span> My Project</span></h2>
+    <div class="portfolio-container">
+
+      <div class="portfolio-box">
+        <img src="images/Codepilot.jpg" alt="Project 1">
+        <div class="portfolio-layer">
+          <h4>AI Code Understanding Platform</h4>
+          <br>
+          <a href="https://github.com/SugumaranJ-2022/AI-Code-Understanding-Platform">View Source Code</i></a> <br>
+          <a href="https://codepilot-ai.onrender.com/"><b>Live Testing</b></a>
+        </div>
+      </div>
+
+      <div class="portfolio-box">
+        <img src="images/portfolio.png" alt="Project 1">
+        <div class="portfolio-layer">
+          <h4>portFolio</h4>
+          <br>
+          <a href="https://github.com/SugumaranJ-2022/Portfolio_My_bio">View Source Code</i></a> <br>
+          <a href="https://sugumaran-portfolio.netlify.app/"><b>Live Testing</b></a>
+        </div>
+      </div>
+
+      <div class="portfolio-box">
+        <img src="images/student portal.webp" alt="Project 1">
+        <div class="portfolio-layer">
+          <h4>Online Portal for Regular and Distance Learning Students</h4>
+          <br>
+          <a href="https://github.com/SugumaranJ-2022/Management_portal">View Source Code</a>
+        </div>
+      </div>
+
+      <div class="portfolio-box">
+        <img src="images/Tour Management.jpg" alt="Project 1">
+        <div class="portfolio-layer">
+          <h4>World Travel Booking</h4>
+          <br>
+          <a href="https://github.com/SugumaranJ-2022/world-travel"><b>View Source Code</b></a> <br>
+          <a href="https://world-travel-web-app.netlify.app/"><b>Live Testing</b></a>
+        </div>
+      </div>
+
+      <div class="portfolio-box">
+        <img src="images/code analyzer.jpg" alt="Project 1">
+        <div class="portfolio-layer">
+          <h4>code analyzer</h4>
+          <br>
+          <a href="https://github.com/SugumaranJ-2022/flask-code-analyzer">View Source Code </a> <br>
+          <a href="https://flask-code-analyzer.onrender.com/">Live Testing </a>
+        </div>
+      </div>
+
+      <div class="portfolio-box">
+        <img src="images/car rental.jpg" alt="Project 1">
+        <div class="portfolio-layer">
+          <h4>Car Rental</h4>
+          <br> <br>
+          <a href="https://github.com/SugumaranJ-2022/Car_Rental">View Source Code</a>
+        </div>
+      </div>
+
+      <div class="portfolio-box">
+        <img src="images/appartment_management.jpg" alt="Project 1">
+        <div class="portfolio-layer">
+          <h4>Appartment Management</h4>
+          <br>
+          <a href="https://github.com/SugumaranJ-2022/Appartment_Visitor">View Source Code </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+<!-- ===== Contact Section ===== -->
+<section class="contact" id="contact">
+  <h2 class="heading"> <span> Contact Me</span></h2>
+
+  <div class="contact-card">
+
+    <div class="contact-left">
+      <img src="images/home.jpg" alt="Contact Image">
+    </div>
+
+    <div class="contact-right">
+      <h3 class="contact-title">Let’s Connect</h3>
+
+
+      <div class="info-box">
+        <i class="fa-solid fa-user"></i>
+        <span>Sugumaran J</span>
+      </div>
+
+      <div class="info-box">
+        <i class="fa-solid fa-phone"></i>
+        <span>+91 93617 45535</span>
+      </div>
+
+      <div class="info-box">
+        <i class="fa-solid fa-envelope"></i>
+        <span>Sugumaranjayabalan@gmail.com</span>
+      </div>
+
+      <div class="info-box">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>Chennai, India</span>
+      </div>
+
+      <div class="contact-buttons">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Sugumaranjayabalan@gmail.com&su=Contact%20From%20Portfolio&body=Hello%20Sugumaran," 
+   target="_blank" class="btn">Gmail</a>
+        <a href="https://wa.me/919361745535" class="btn">WhatsApp</a>
+<a href="tel:9361745535" class="btn" style="z-index:9999; position:relative;">Call</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+ <footer class="footer">
+    <div class="footer-text">
+      <p>Created By <span>Sugumaran J</span> | All Rights Reserved  | </p>
+    </div>
+    <div class="footer-iconTop">
+  <a href="#home"><i class="fas fa-arrow-up"></i></a>
+</div>
+  </footer>
+  <br>
+  
+  <!-- Include external JS libs first -->
+   <script src="server.js"></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</body>
+</html>
